@@ -1,0 +1,12 @@
+{
+  "name": "workerman/gateway-worker-demo",
+  "keywords": [
+    "gateway-worker"
+  ],
+  "homepage": "http://www.workerman.net",
+  "license": "MIT",
+  "require": {
+    "php": "^8.0",
+    "workerman/gateway-worker": "^3.0"
+  }
+}
