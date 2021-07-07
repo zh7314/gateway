@@ -2,43 +2,10 @@
 branches: {
   }
 fileChange:
-  /.gitattributes:
-    newFile: !uuid '967315dd3d16d50942fa7abd383dfb95ec685491'
-    oldFile: null
-  /.gitignore:
-    newFile: !uuid '7b062b7ac9759911dbd311155cf22c51772b2664'
-    oldFile: null
-  /README.en.md:
-    newFile: null
-    oldFile: !uuid '05917d967abf9870517b402c856bcad1dc51367f'
   /README.md:
-    newFile: !uuid 'c7500022f45d6370687d8693dbbee94874183759'
-    oldFile: !uuid 'fc90ae41bf831fd76ef18fb8faeb13f29a5208c3'
-  /app:
-    newFile: !uuid '0e89b67905897bb551f6d375df86625511348384'
-    oldFile: null
-  /app/Events.php:
-    newFile: !uuid '7918eb4e3a69220a12b657ec783de1ca4db92ac8'
-    oldFile: null
-  /app/worker_start.php:
-    newFile: !uuid 'f2620540c3af9d95289347bfcf2e697e9469e517'
-    oldFile: null
-  /composer.json:
-    newFile: !uuid '9f68267971e82ce2521435b087cfc81af3d9c647'
-    oldFile: null
-  /composer.lock:
-    newFile: !uuid '5893d76601621a2f3dcbb0050b798ba39ae5ecc4'
-    oldFile: null
-  /gateway:
-    newFile: !uuid '68541a5f01d5ace9f6fe57520e179e46e17b62d8'
-    oldFile: null
-  /gateway/gateway_start.php:
-    newFile: !uuid 'cbab0fc24ac09d04bcb9bb72441e315713824d9a'
-    oldFile: null
-  /gateway/register_start.php:
-    newFile: !uuid 'c563ab5df007196b67eddcf047680265450491e4'
-    oldFile: null
-gitCommitId: !uuid 'b6d14cd099b370e37cc50b75720b6b318ca13764'
+    newFile: !uuid '163a9bba9f9925dc55349e908fb212f0493915bc'
+    oldFile: !uuid 'c7500022f45d6370687d8693dbbee94874183759'
+gitCommitId: !uuid '46ba850d49f3723f00053a72f20c862998e75221'
 renames: {
   }
-revisionId: 2
+revisionId: 3
