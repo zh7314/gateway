@@ -2,6 +2,8 @@
 
 #### 介绍
 完美支持php8
+`composer install`
+就可以运行了
 
 #### 单机启动顺序
 `php register_start.php`   
